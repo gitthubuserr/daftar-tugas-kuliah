@@ -1,13 +1,46 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>daftar-tugas-kuliah</title>
+    <meta name="description" content="Aplikasi pengelola daftar tugas kuliah" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Daftar Tugas Kuliah</title>
   </head>
   <body>
-    <div id="app"></div>
+    <main class="container">
+      <header>
+        <h1 id="app-title"></h1>
+        <p id="app-summary" aria-live="polite"></p>
+      </header>
+
+      <form id="task-form" class="card">
+        <label>Nama tugas
+          <input id="title" name="title" type="text" required maxlength="100" autocomplete="off" />
+        </label>
+        <label>Mata kuliah
+          <input id="course" name="course" type="text" required maxlength="100" />
+        </label>
+        <label>Tenggat
+          <input id="deadline" name="deadline" type="date" required />
+        </label>
+        <div class="actions">
+          <button id="submit-btn" type="submit">Tambah tugas</button>
+          <button id="cancel-btn" type="button" class="secondary" hidden>Batal</button>
+        </div>
+      </form>
+
+      <nav class="filters" aria-label="Filter status">
+        <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button type="button" data-filter="belum" aria-pressed="false">Belum Selesai</button>
+        <button type="button" data-filter="selesai" aria-pressed="false">Selesai</button>
+      </nav>
+
+      <ul id="task-list"></ul>
+      <p id="empty-state" hidden>Belum ada tugas di sini.</p>
+
+      <footer id="app-version"></footer>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
