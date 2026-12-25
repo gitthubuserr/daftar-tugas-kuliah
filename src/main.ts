@@ -6,7 +6,7 @@ import type { Filter, Task, TaskInput } from './types';
 
 const STORAGE_KEY = 'daftar-tugas-kuliah';
 
-// Generics: ambil elemen DOM dengan tipe yang tepat.
+//  Generics: ambil elemen DOM dengan tipe yang tepat.
 function getElement<T extends Element>(selector: string): T {
   const el = document.querySelector<T>(selector);
   if (!el) throw new Error(`Elemen tidak ditemukan: ${selector}`);
