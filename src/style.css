@@ -29,7 +29,7 @@ input { width: 100%; min-width: 0; border: 1px solid #9ca3af; }
 
 button { border: 1px solid transparent; background: #1d4ed8; color: #fff; cursor: pointer; }
 button.secondary { background: #fff; color: #1f2937; border-color: #9ca3af; }
-button.danger { background: #b91c1c; }
+button.danger { background: #b01a1a; }
 :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
 
 .actions, .filters { display: flex; flex-wrap: wrap; gap: 8px; }
